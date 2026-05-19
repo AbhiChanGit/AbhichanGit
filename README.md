@@ -2,12 +2,14 @@
 
 Computer Science major at UC, building intelligent systems at the intersection of production software engineering and computer vision research.
 
-## 🔧 Active Initiatives & Core Projects
+## 🔧 Currently Working On
 
 ### 📱 Android Automated Bug Reproduction Framework (`REBL`)
 Working alongside a research team validating and expanding **REBL**, an end-to-end, LLM-powered framework that automatically reproduces Android crash and non-crash functional bugs using raw textual report descriptions.
 * **Active Focus:** Testing bug reproduction robustness across varying physical device matrices, OS configurations, and edge environment constraints.
 * **Technical Footprint:** Evaluating feedback-driven context prompts against UI Automator2 structures to optimize multi-action sequence executions and circumvent traditional token threshold limitations.
+
+## 🧪 Previous Initiatives & Research Projects
 
 ### 🤖 Local RAG Enterprise Engine | [UC-Intelligence-Hub](https://github.com/UC-International-AI-Lab/UC-Intelligence-Hub/tree/dev)
 * Architected a fully localized Retrieval-Augmented Generation (RAG) platform using **FastAPI**, **LangChain**, and **ChromaDB** to parse and query university partnership records securely.
