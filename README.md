@@ -15,7 +15,7 @@ Working alongside a research team validating and expanding **REBL**, an end-to-e
 * Architected a fully localized Retrieval-Augmented Generation (RAG) platform using **FastAPI**, **LangChain**, and **ChromaDB** to parse and query university partnership records securely.
 * Embedded an asynchronous SharePoint REST pipeline wrapped in Microsoft Entra ID authentication and coupled it with FlashRank document rerank algorithms to suppress LLM hallucination indexes.
 
-### 🏃 Biomechanical Kinematics & Signal Processing | [GripForce-LoadForce](https://github.com/UCAHPNLab/GripForce-LoadForce)
+### 🏃 Biomechanical Kinematics & Signal Processing | [GripForce-LoadForce](https://github.com/UCAHPNLab/GripForce-LoadForce) [QTM-Realtime-Kinematics](https://github.com/UCAHPNLab/qtm-realtime-kinematics)
 * **Data Transformation:** Developed Python data transformation utilities to handle biomechanical signal data extraction, structuring time-series multi-sensor load distributions for force resistance analysis.
 * **Real-Time Streaming:** Built real-time asynchronous streaming scripts using `qtm-rt` to intercept live 3D marker coordinate trajectories directly from **Qualisys Track Manager**, mapping continuous hip and knee sagittal angles on the fly using vector dot-product geometry.
 
