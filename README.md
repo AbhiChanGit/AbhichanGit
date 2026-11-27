@@ -13,12 +13,12 @@ A pre-flight diagnostic station for quadcopters: the drone sits in a test stand,
 * **Real time:** Wrote the live detector that scores the ESP32 sensor streams and returns a verdict per throttle condition, validated by replaying recorded sessions; live rig testing is in progress.
 * Next (Spring 2027): on-board inference and a verdict hook into the PX4 autopilot.
 
+## 🧪 Previous Initiatives & Research Projects
+
 ### 👁️ Byte: Hands-Free Computer Control | [Rai1975/byte](https://github.com/Rai1975/byte) | 🥇 First Place, MakeUC 2026
 Control a computer with your eyes, jaw and voice, built in a weekend at UC's hackathon.
 * Built the webcam-only eye-tracking cursor (MediaPipe face landmarks, 13-point calibration, One Euro smoothing) and talk detection.
 * Built the Arduino jaw-tap clicker with a tap-driven action menu, and integrated the team's Whisper + Claude voice agent.
-
-## 🧪 Previous Initiatives & Research Projects
 
 ### 📱 Android Automated Bug Reproduction Framework (`REBL`)
 Worked with a research team validating and expanding **REBL**, an end-to-end, LLM-powered framework that automatically reproduces Android crash and non-crash functional bugs using raw textual report descriptions.
