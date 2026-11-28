@@ -7,11 +7,10 @@ Computer Science major at UC, who constantly dives down rabbit holes.
 ### 🚁 AeroSense: Acoustic Drone Fault Detection | Senior Design, UC Applied Autonomy Lab
 <img src="https://raw.githubusercontent.com/AbhiChanGit/AbhichanGit/main/assets/aerosense_logo.png" alt="AeroSense logo" width="360">
 
-A pre-flight diagnostic station for quadcopters: the drone sits in a test stand, each motor spins at set throttles, microphones and accelerometers on every arm record, and a model returns **Safe to Fly** or **Fault Detected** before takeoff. Team of three; I own the ML and data side.
+A pre-flight diagnostic station for quadcopters: the drone sits in a test stand, each motor spins at set throttles, microphones and accelerometers on every arm record, and a model returns **Safe to Fly** or **Fault Detected** before takeoff.
 * **Test design:** Wrote the test plan and ran the sensor-placement study that picked the mic and accelerometer positions (2 of 8 candidates) used on all four arms.
 * **Detection:** Built a healthy-only anomaly detector (Mahalanobis distance on mic and vibration spectra, scikit-learn) that caught **86%** of seeded motor and propeller faults on held-out test setups.
-* **Real time:** Wrote the live detector that scores the ESP32 sensor streams and returns a verdict per throttle condition, validated by replaying recorded sessions; live rig testing is in progress.
-* Next (Spring 2027): on-board inference and a verdict hook into the PX4 autopilot.
+* ** Real-time:** Wrote the live detector that scores the ESP32 sensor streams and returns a verdict per throttle condition, validated by replaying recorded sessions; live rig testing is in progress.
 
 ## 🧪 Previous Initiatives & Research Projects
 
