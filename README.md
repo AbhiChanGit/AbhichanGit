@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Abhishek Chandra
 
-Computer Science major at UC, building intelligent systems at the intersection of production software engineering and computer vision research.
+Computer Science major at UC, who constantly dives down rabbit holes.
 
 ## 🔧 Currently Working On
 
